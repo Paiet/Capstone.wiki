@@ -13,4 +13,4 @@ https://www.securicon.com/ingredients-for-an-ics-lab-how-to-build-an-ics-lab-fro
 | 5 | Rocchetto, Marco, and Nils Ole Tippenhauer. “Towards Formal Security Analysis of Industrial Control Systems.” Proceedings of the 2017 ACM on Asia Conference on Computer and Communications Security, Association for Computing Machinery, 2017, pp. 114–26. ACM Digital Library, https://doi.org/10.1145/3052973.3053024. |
 |  | This article presents a study of current threats to industrial systems and some perspectives on them. |
 | 6 | Palo Alto Networks Cybersecurity Academy: Log in to the Site. https://paloaltonetworksacademy.net/pluginfile.php/445353/mod_assign/introattachment/0/EDU-210-90b-Lab%20Guide.pdf?forcedownload=1. Accessed 16 Oct. 2022. |
-|  | Documentation on how to set up Palo Alto Firewall |
+|  | This PDF is documentation on how to set up Palo Alto Firewalls. |
