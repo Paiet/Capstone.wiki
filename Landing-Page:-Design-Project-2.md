@@ -9,15 +9,15 @@
 * Our goal is to set up the SCADA network and acquire more SCADA devices after meeting with a supplier.
 
 ### Week 1 and 2 - Level 1: Controls
-For this sprint we will set up the devices that controls the ICS.
+Level 1 controls comprise of various systems that monitor and send commands to devices at level 0. 
+[https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics](https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics)
 * Batch Control
 * Discrete Control
 * Continuous Process Control
 * Safety Control
- 
 
-
-### Weel 3-5 - Set up Process Control/SCADA Zone
+### Week 3-5 - Set up Process Control/SCADA Zone
+Level 2: Area Supervisory Control devices are devices that control the overall processes within the system to supervise, monitor, and control physical processes.
 * Level 2: Area Supervisory Control
 * Factory Talk Application Server
 * Machine: Engineering Workstation (Done)
