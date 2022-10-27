@@ -6,6 +6,7 @@
 * Milestone [https://github.com/Paiet/Capstone/milestone/2](https://github.com/Paiet/Capstone/milestone/2)
 
 ## Tasks
+* Our goal is to set up the SCADA network and acquire more SCADA devices after meeting with a supplier.
 
 ### Week 1 and 2 - Level 1: Controls
 * Batch Control
