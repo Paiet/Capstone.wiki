@@ -2,7 +2,7 @@ https://www.securicon.com/ingredients-for-an-ics-lab-how-to-build-an-ics-lab-fro
 
 | #  | Citation |
 | ------------- | ------------- |
-| 1 | Catherine, Catherine. “Purdue Model for Industrial Control System (ICS) - Lanner Electronics | Network Appliance | UCPE SD-WAN| MEC Server | Intelligent Edge Appliance.” Https://Www.Lannerinc.Com/, 20 July 2022, https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics#:~:text=Level%202%20%E2%80%93%20Area%20supervisory%20control,monitor%2C%20and%20control%20physical%20processes.
+| 1 | Catherine, Catherine. “Purdue Model for Industrial Control System (ICS) - Lanner Electronics | Network Appliance | UCPE SD-WAN| MEC Server | Intelligent Edge Appliance.” Https://Www.Lannerinc.Com/, 20 July 2022, https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics#:~:text=Level%202%20%E2%80%93%20Area%20supervisory%20control,monitor%2C%20and%20control%20physical%20processes. |
 | | This article explains the Purdue Model for ICS that we are basing our project off of.
 | 2 | Kirkpatrick, Keith. “Protecting Industrial Control Systems.” Communications of the ACM, vol. 62, no. 10, Sept. 2019, pp. 14–16. October 2019, https://doi.org/10.1145/3355377. |
 |  | Finding, and plugging, the security holes in SCADA. |
