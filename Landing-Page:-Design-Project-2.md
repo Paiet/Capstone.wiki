@@ -18,6 +18,7 @@ Level 1 controls comprise of various systems that monitor and send commands to d
 
 ### Week 3-5 - Set up Process Control/SCADA Zone
 Level 2: Area Supervisory Control devices are devices that control the overall processes within the system to supervise, monitor, and control physical processes.
+[https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics](https://www.lannerinc.com/news-and-events/eagle-lanner-tech-blog/purdue-model-for-industrial-control-system-ics)
 * Level 2: Area Supervisory Control
 * Factory Talk Application Server
 * Machine: Engineering Workstation (Done)
