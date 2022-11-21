@@ -1,5 +1,5 @@
 | BOM Name: Copy of ICS Project |   |   |   | 
--- | -- | -- | --
+| -- | -- | -- | -- |
 | BOM Note: |   |   |   |   | 
 | Item Code | Qty | Description | Price | Total | 
 | CR950-K301-C298 | 1 | Code barcode scanner, 1D and 2D,   imager, 1280 x 960 optical resolution, USB. 6ft USB cable included. | $138.00 | $138.00 |
