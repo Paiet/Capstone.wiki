@@ -25,3 +25,4 @@
 | EA-DC-CON | 3 | C-more DC 5-terminal power   connector, replacement. For use with C-more EA7 and EA9 series touch panels. | $18.50 | $55.50|
 | | | Description | | |
 | EA-ADPTR-4 | 1 | C-more DSUB port adapter, 15-pin   male to 15-pin female, right angle cable entry. For use with C-more Micro EA1   series 4in and 6in HMIs, C-more Micro EA3 series 3in, 4in, and 6in HMIs,   C-more EA9 6in and 7in HMIs. | $50.00 | $50.00 |
+| | | Description | | |
