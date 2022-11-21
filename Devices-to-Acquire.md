@@ -1,4 +1,4 @@
-| BOM Name: Copy of ICS Project |   |   |   | 
+| BOM Name: Copy of ICS Project |   |   |   |  |
 | -- | -- | -- | -- | -- |
 | BOM Note: |   |   |   |   | 
 | Item Code | Qty | Description | Price | Total | 
