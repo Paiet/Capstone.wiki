@@ -15,4 +15,6 @@ There are a lot of dependencies required for the ICS project, though among the d
 | Server | Physical or virtual server(s) capable of hosting the rest of our services | None | Purchased ourselves |
 | Manufacture/LC's help (optional) | If the project is allowed to continue after the end of the year, a delegated team and individuals need to be there to work with manufacturers at the LC and coordinate further efforts | None | School |
 
+The main variables are the Industrial Control Systems, which can come in many forms. Anything that runs OpenPLC or OpenICS could work too. The supplementary services could also run in either a VM (ideal) or, at worst, run alongside each other on a Raspberry Pi (less than ideal) or our ESXI server. Making the project cloud-hosted might also be possible, though that would incur much higher costs regularly.
+
 https://github.com/Paiet/Capstone/blob/master/design-presentation/dependancies.md
