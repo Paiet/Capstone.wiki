@@ -13,6 +13,6 @@ There are a lot of dependencies required for the ICS project, though among the d
 | VMware | VMware is needed to host the VMs required for the network and create simulations of traffic | None | Ourselves |
 | Router/Firewall | Physical and virtual routers capable of running Pan-OS | $0-300 | School (virtual or already purchased ourselves) |
 | Server | Physical or virtual server(s) capable of hosting the rest of our services | None | Pruchesd ourselves |
-| Manafacuter/LC help (optional) | If the project is allowed to continue after the end of the year, a delegated team and individuals need to be there to work with manufacturers at the LC and coordinate further efforts | None | School |
+| Manufacture/LC's help (optional) | If the project is allowed to continue after the end of the year, a delegated team and individuals need to be there to work with manufacturers at the LC and coordinate further efforts | None | School |
 
 https://github.com/Paiet/Capstone/blob/master/design-presentation/dependancies.md
