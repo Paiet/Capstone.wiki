@@ -8,3 +8,6 @@ In this design project, We'll find and document (testing wherever possible) vari
 Objectives
 ----------
 The result of this design project should include tabled comparisons of ICS hardware, ICS software, and vendor options, plus information about how well they might work with the rest of the networks and vendor selections (ensuring maximum compatibility). The initial documentation need not be deeply technical, which will come later. We'll also research and write detailed notes about ICS protocols that'll be referenced later.
+
+Documentation
+-------------
