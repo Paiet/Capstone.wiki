@@ -11,3 +11,8 @@ The result of this design project should include tabled comparisons of ICS hardw
 
 Documentation
 -------------
+ - ICS
+  - SCADA
+  - HMI
+  - IED
+  - PLC
