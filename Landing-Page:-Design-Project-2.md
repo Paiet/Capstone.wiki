@@ -6,7 +6,7 @@
 * Milestone [https://github.com/Paiet/Capstone/milestone/2](https://github.com/Paiet/Capstone/milestone/2)
 
 ## Tasks
-* In design project 2, we will deploy a network that builds on our research from Design Project 1. We'll continue to study ICS, focusing more on the deployment, troubleshooting, and attacks one could carry against these systems. We'll set up a test network with a few devices, Global Protect VPN, Control Server, and, ideally, our ICS devices, with a C2 server (Covenant), time permitting. The purpose of this project is to document the entire setup and troubleshooting process so that during implementation, it is as simple as following instructions, leaving more room for other steps like automation. We will also take time (as available) to test hardware and software options, specifically the OpenPLC (again, availability permitting).
+* In Design Project 2, we will deploy a network that builds on our research from Design Project 1. We'll continue to study ICS, focusing more on the deployment, troubleshooting, and attacks one could carry against these systems. We'll set up a test network with a few devices, Global Protect VPN, Control Server, and, ideally, our ICS devices, with a C2 server (Covenant), time permitting. The purpose of this project is to document the entire setup and troubleshooting process so that during implementation, it is as simple as following instructions, leaving more room for other steps like automation. We will also take time (as available) to test hardware and software options, specifically the OpenPLC (again, availability permitting).
 
 ObjectivesOur goal is to set up the SCADA network and acquire more SCADA devices after meeting with a supplier.
 
