@@ -15,3 +15,10 @@ The code we provided is an example of ladder logic, a graphical programming lang
 Ladder logic is not a traditional programming language like C or Python. Still, it is a way of representing control logic in a graphical format that is easy for people to understand. Ladder logic programs are typically created using specialized software tools for programming PLCs and other ICS systems.
 
 In the example code that we provided, the `VAR` keyword is used to declare variables, the `READ_TEMPERATURE()` and `READ_SETPOINT()` functions are used to read the temperature and setpoint values from sensors, and the `IF` and `END_IF` keywords are used to create a conditional statement. The `WRITE_HEATER()` function is used to write the heater's status to an output device. These are all specific to ladder logic and are not part of any traditional programming language.
+
+## Sources
+- Wikimedia Foundation. (2022, December 23). Function block diagram. Wikipedia. Retrieved December 30, 2022, from https://en.wikipedia.org/wiki/Function_block_diagram#:~:text=The%20Function%20Block%20Diagram%20(FBD,to%20blocks%20by%20connection%20lines. 
+
+- Wikimedia Foundation. (2022, November 30). Structured text. Wikipedia. Retrieved December 30, 2022, from https://en.wikipedia.org/wiki/Structured_text 
+
+- Wikimedia Foundation. (2022, October 17). Ladder logic. Wikipedia. Retrieved December 30, 2022, from https://en.wikipedia.org/wiki/Ladder_logic 
