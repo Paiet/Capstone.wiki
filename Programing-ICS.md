@@ -1,8 +1,6 @@
-ICS, or Industrial Control Systems, are computer systems that control and monitor industrial processes. They are typically used in manufacturing, power generation, and water treatment.
-
 There are several different programming languages and tools that can be used to program ICS systems, including:
 
-1.  Ladder logic: This is a graphical programming language commonly used in programmable logic controllers (PLCs), a type of ICS system. Ladder logic is based on electrically charged wires that can be either on or off and is used to create logical control circuits.
+1.  Ladder logic: This is a graphical programming language commonly used in programmable logic controllers (PLCs), an ICS system. Ladder logic is based on electrically charged wires that can be either on or off and is used to create logical control circuits.
 
 2.  Structured text: This is a high-level programming language similar to C or Pascal, often used to program PLCs and other ICS systems. Structured text is more flexible than ladder logic, allowing for more complex control logic to be implemented.
 
