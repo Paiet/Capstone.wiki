@@ -9,4 +9,4 @@
 </li>
 </ul>
 
-[Sarah](https://github.com/Paiet/Capstone/wiki/Reflections---Sarah)
+* [Sarah](https://github.com/Paiet/Capstone/wiki/Reflections---Sarah)
