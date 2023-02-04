@@ -18,7 +18,7 @@
 
 ### Issues Encountered and Addressed:
 
--   Issues sources ICS components.
+-   Issues sourcing ICS components.
 -   Compatibility issues between different ICS components.
 -   Limited understanding of ICS protocols and communication patterns.
 -   Difficulty in configuring and integrating the ICS components.
