@@ -6,7 +6,7 @@
   * We reached out to the Leahy Center about helping us acquire the remaining devices.
   * We researched the coding language needed to program our PLC's and wrote a preliminary code.
 * Issues encountered and how you addressed them
-  * The school was unable to pay for our remaining devices, so we reached to out to the Leahy Center to see if they. could help.
+  * The school was unable to pay for our remaining devices, so we reached to out to the Leahy Center to see if they could help.
 * Skills acquired or strengthened and lessons learned
   * Ldl programming language.
 * Thoughts/ideas that may impact the next week of work on your Capstone
@@ -23,4 +23,17 @@
   * Ldl programming language.
   * Knowledge of ICS protocols, communication patterns, and architecture
 * Thoughts/ideas that may impact the next week of work on your Capstone
-  * Acquiring the right cables and our PLC is necessary for us to make significant progress on our project,
+  * Acquiring the right cables and our PLC is necessary for us to make significant progress on our project
+
+
+## Week 04 Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * We acquired the rest of our devices and are waiting for them to be delivered.
+  * The Leahy Center agreed to work with us.
+* Issues encountered and how you addressed them
+  * The capstone comity was unable to purchase out devices, so we reached out to the Leahy Center and got them to purchase them for us.
+* Skills acquired or strengthened and lessons learned
+  * Ldl programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Acquiring the devices is a necessary part of our project, they should arrive within the next week.
