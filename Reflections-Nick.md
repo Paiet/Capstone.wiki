@@ -18,7 +18,7 @@
 
 ### Issues Encountered and Addressed:
 
--   Issues sourcing ICS components.
+-   Issues are sourcing ICS components.
 -   Compatibility issues between different ICS components.
 -   Limited understanding of ICS protocols and communication patterns.
 -   Difficulty in configuring and integrating the ICS components.
@@ -34,3 +34,45 @@
 -   The importance of thorough research and analysis in setting up an ICS.
 -   The need for careful planning and testing to ensure proper functionality and scalability.
 -   The significance of seeking expert advice and consulting relevant literature in addressing technical challenges.
+
+## Week 4
+Key Objectives for the Sprint:
+Summary of Accomplishments: We successfully acquired the remaining devices for our Industrial Control System (ICS) network in this sprint. We were initially unable to purchase the devices ourselves, but we reached out to the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
+
+Tasks Worked On:
+
+-   Research and identify the necessary devices for the ICS network.
+-   Contact and negotiate with suppliers and vendors for the devices.
+-   Seek alternative solutions for procurement, such as reaching out to the Leahy Center.
+
+Tasks Completed:
+
+-   Acquired the remaining devices for the ICS network.
+
+Issues Encountered and How Addressed:
+
+-   Unable to purchase the devices ourselves.
+-   Solved by reaching out to the Leahy Center and obtaining their agreement to purchase the devices for us.
+
+Skills Acquired or Strengthened:
+
+-   Knowledge of the Ldl programming language.
+-   Understanding of ICS protocols, communication patterns, and architecture.
+
+Lessons Learned:
+
+-   The importance of having a backup plan when procurement challenges arise.
+-   The value of partnerships and collaborations in achieving project goals.
+
+Thoughts/Ideas Impacting Next Week's Work:
+
+-   The arrival of the devices is a crucial next step in our project, and we're awaiting them.
+-   We will begin setting up the ICS network as soon as the devices arrive.
+-   Research and identify the hardware and software components for the ICS network.
+-   Purchase all required components and make sure they are received on time.
+-   Establish a timeline for the setup of the ICS network.
+-   Create a budget for the procurement and setup of the ICS network.
+-   Research and select the best suppliers and vendors for the components.
+-   Negotiate favorable prices and delivery times with suppliers and vendors.
+-   Ensure that all components are compatible with each other and the ICS network.
+-   Document all procurement and setup processes for future reference.
