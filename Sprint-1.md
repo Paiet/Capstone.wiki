@@ -23,4 +23,4 @@ In this sprint, we have successfully achieved our research and purchasing. Howev
 
 4. Link to your GitHub Project Board: https://github.com/users/Paiet/projects/2
 
-5 Link to demonstration video: https://drive.google.com/file/d/1fqDRXBsMRF9_UchHxi3Kat9yl4hNdIbi/view?usp=sharing
+5. Link to demonstration video: https://drive.google.com/file/d/1fqDRXBsMRF9_UchHxi3Kat9yl4hNdIbi/view?usp=sharing
