@@ -1,7 +1,5 @@
-# Sprint 1
-
 1. Deliverable Statement:
-In this sprint, we have successfully achieved our research and purchasing. However, we could not install all required hardware and software components and configure network devices (apart from Splunk and Security Onion). Our objective was to have a fully operational ICS network ready for the next phase of our capstone project. This deliverable shows that we have successfully achieved our first and third goals but not our setup goals.
+In this sprint, we have successfully achieved our research and purchasing. However, we could only install some required hardware and software components and configure network devices (apart from Splunk and Security Onion). Our objective was to have a fully operational ICS network ready for the next phase of our capstone project. This deliverable shows that we have successfully achieved our first and third goals but not our setup goals.
 
 3. References:
 - NIST SP 800-82 Guide to Industrial Control Systems (ICS) Security
