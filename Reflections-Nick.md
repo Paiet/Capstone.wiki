@@ -35,7 +35,7 @@
 -   The need for careful planning and testing to ensure proper functionality and scalability.
 -   The significance of seeking expert advice and consulting relevant literature in addressing technical challenges.
 
-## Week 04 Reflection
+## Week 04 Reflection:
 Key Objectives for the Sprint:
 Summary of Accomplishments: We successfully acquired the remaining devices for our Industrial Control System (ICS) network in this sprint. We were initially unable to purchase the devices ourselves, but we reached out to the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
 
