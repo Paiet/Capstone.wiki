@@ -25,7 +25,6 @@
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Acquiring the right cables and our PLC is necessary for us to make significant progress on our project
 
-
 ## Week 04 Reflection
 * Summary of accomplishments, tasks worked on, tasks completed
   * We acquired the rest of our devices and are waiting for them to be delivered.
@@ -37,3 +36,16 @@
   * Knowledge of ICS protocols, communication patterns, and architecture
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Acquiring the devices is a necessary part of our project, they should arrive within the next week.
+
+## Week 05 Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * The rest of our devices were delivered.
+  * We acquired some cabling.
+  * We begun setting up our environment
+* Issues encountered and how you addressed them
+  * The lack of available documentation on how to cable and set up our PLCs.
+* Skills acquired or strengthened and lessons learned
+  * Ldl programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Cabling our environment is crucial to getting everything working
