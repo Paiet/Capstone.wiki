@@ -42,8 +42,9 @@
   * The rest of our devices were delivered.
   * We acquired some cabling.
   * We begun setting up our environment
+  * Reached out the ICS experts as well as consulted online forums and resources to gain knowledge and insights on how to set up our environment.
 * Issues encountered and how you addressed them
-  * The lack of available documentation on how to cable and set up our PLCs.
+  * The lack of available documentation on how to cable and set up our PLCs. Our own documentation on how to set up ICS systems may be useful for future reference.
 * Skills acquired or strengthened and lessons learned
   * Ldl programming language.
   * Knowledge of ICS protocols, communication patterns, and architecture
