@@ -76,3 +76,17 @@ Thoughts/Ideas Impacting Next Week's Work:
 -   Negotiate favorable prices and delivery times with suppliers and vendors.
 -   Ensure that all components are compatible with each other and the ICS network.
 -   Document all procurement and setup processes for future reference.
+
+Week 05 Progress Report
+-----------------------
+-   Accomplishments, Tasks Undertaken, and Tasks Completed
+    -   Delivery of the remaining devices
+    -   Acquisition of cabling materials
+    -   Initiated the setup process of our environment
+-   Challenges Experienced and How They Were Addressed
+    -   Inadequate documentation on how to cable and set up the PLCs, which was overcome by reaching out to experts in the field, consulting online forums and resources to gather information and insights.
+-   Acquired or Enhanced Skills and Lessons Learned
+    -   Proficiency in LDL programming language
+    -   Knowledge of ICS protocols, communication patterns, and system architecture
+-   Thoughts and Ideas That May Influence the Next Phase of Capstone
+    -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed promptly. Additionally, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
