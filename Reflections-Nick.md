@@ -77,8 +77,8 @@ Thoughts/Ideas Impacting Next Week's Work:
 -   Ensure that all components are compatible with each other and the ICS network.
 -   Document all procurement and setup processes for future reference.
 
-Week 05 Progress Report
------------------------
+Week 05 Reflection:
+-------------------
 -   Accomplishments, Tasks Undertaken, and Tasks Completed
     -   Delivery of the remaining devices
     -   Acquisition of cabling materials
