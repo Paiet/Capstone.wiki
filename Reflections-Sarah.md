@@ -57,7 +57,7 @@
   * Reached out the ICS experts to determine the most efficent way to develop solutions to networking and wiring issues.
   * Ordered solid copper core cables
   * Maintained a safe working environment and prevented accidents such as electrical fires.
-  * Aquired a new battery for our multimeter
+  * Acquired a new battery for our multimeter
 * Issues encountered and how you addressed them
   * The lack of available documentation on how to cable and set up our PLCs. Our own documentation on how to set up ICS systems may be useful for future reference.
   * Experienced issues with power distributing due to continuity issues, resulting in triggering the circuit breaker. Addressed this issue by utilizing a multimeter to test continuity during the wiring process.
