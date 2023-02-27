@@ -50,3 +50,21 @@
   * Knowledge of ICS protocols, communication patterns, and architecture
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Cabling our environment is crucial to getting everything working
+
+## Week 06 Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * We begun setting up our environment
+  * Reached out the ICS experts to determine the most efficent way to develop solutions to networking and wiring issues.
+  * Ordered solid copper core cables
+  * Maintained a safe working environment and prevented accidents such as electrical fires.
+  * Aquired a new battery for our multimeter
+* Issues encountered and how you addressed them
+  * The lack of available documentation on how to cable and set up our PLCs. Our own documentation on how to set up ICS systems may be useful for future reference.
+  * Experienced issues with power distributing due to continuity issues, resulting in triggering the circuit breaker. Addressed this issue by utilizing a multimeter to test continuity during the wiring process.
+* Skills acquired or strengthened and lessons learned
+  * Ldl programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+  * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Cabling our environment is crucial to getting everything working
+  * Wiring and cording our PLCs is important to ensure successful integration of the entire system
