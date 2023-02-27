@@ -90,3 +90,17 @@ Week 05 Reflection:
     -   Knowledge of ICS protocols, communication patterns, and system architecture
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
     -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed promptly. Additionally, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
+
+Week 06 Reflection:
+-------------------
+-   Accomplishments, Tasks Undertaken, and Tasks Completed
+    -   Worked with industrial professionals on solutions to our networking and wiring issues
+    -   Orderded solid copper core cables 
+    -   Didn't burn down 194 :)
+-   Challenges Experienced and How They Were Addressed
+    -   Our multimeter died on us, resulting in our inability to test the continuity of our wiring setup. We solved it by acquiring a new batter for it.
+    -   Power distribution issues that resulted from continuity issues causing a circuit breaker to trigger. We addressed this using a multimeter to test continuity when wiring to issue proper configuration.
+-   Acquired or Enhanced Skills and Lessons Learned
+    -   Acquired knowledge in electrical wiring and QA testing using a multimeter
+-   Thoughts and Ideas That May Influence the Next Phase of Capstone
+    -   We must work on wiring and writing code for each of our PLC's test processes.
