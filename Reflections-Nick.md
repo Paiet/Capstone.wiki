@@ -104,3 +104,29 @@ Week 06 Reflection:
     -   Acquired knowledge in electrical wiring and QA testing using a multimeter
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
     -   We must work on wiring and writing code for each of our PLC's test processes.
+
+Week 07 Reflection:
+-------------------
+Summary of accomplishments, tasks worked on, tasks completed:
+
+-   Researched security measures for industrial control systems
+-   Created a risk management plan for industrial control systems
+-   Identified potential vulnerabilities
+-   Started developing a contingency plan in case of a security breach
+
+Issues encountered and how you addressed them:
+
+-   Difficulty finding reliable sources for information on security measures
+-   Consulted with an advisor and used a combination of academic journals and industry publications to gather information
+
+Skills acquired or strengthened and lessons learned:
+
+-   Strengthened research skills
+-   Learned about the importance of thorough risk management planning
+-   Gained a deeper understanding of the potential consequences of a cyberattack on industrial control systems and the importance of developing contingency plans
+
+Thoughts/ideas that may impact the next week of work on your Capstone:
+
+-   Develop a comprehensive security plan for industrial control systems
+-   Incorporate the risk management and contingency plans developed so far
+-   Explore the potential use of artificial intelligence in detecting and preventing cyberattacks on industri
