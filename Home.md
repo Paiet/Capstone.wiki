@@ -24,16 +24,15 @@ Capstone Design
     -   [Modbus](https://github.com/Paiet/Capstone/wiki/Modbus)
     -   [Testing VPNs](https://github.com/Paiet/Capstone/wiki/Testing-Different-VPNs-for-ICS)
     -   [Looking for ICS Forensics Artifacts](https://github.com/Paiet/Capstone/wiki/Looking-at-ICS-Forensics-Artifacts)
-    -   [ICS](https://github.com/dannytech/cc-ccc/wiki/Router-Operating-Systems)
--   [Design Project 2](https://github.com/dannytech/cc-ccc/wiki/Design-Project-2)
-    -   [Test Network](https://github.com/dannytech/cc-ccc/wiki/Test-Network)
-    -   [VyOS](https://github.com/dannytech/cc-ccc/wiki/VyOS)
+    -   [ICS](https://github.com/Paiet/Capstone/wiki/ICS)
+-   [Design Project 2](https://github.com/Paiet/Capstone/wiki/Landing-Page:-Design-Project-2)
+    -   [Test Network]()
+    -   [Palo Alto NGFW](https://github.com/Paiet/Capstone/wiki/Pan-OS)
 
 ### Miscellaneous
 
--   [Peers](https://github.com/dannytech/cc-ccc/wiki/Peers)
--   [Services](https://github.com/dannytech/cc-ccc/wiki/Services)
--   [Background and History](https://github.com/dannytech/cc-ccc/wiki/Background-and-History)
+-   [Services](https://github.com/Paiet/Capstone/wiki/Services-for-Automation)
+-   [Background and History](https://github.com/Paiet/Capstone/wiki/Background-and-History)
 
 Capstone Implementation
 -----------------------
