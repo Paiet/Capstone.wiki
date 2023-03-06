@@ -39,7 +39,7 @@ Capstone Implementation
 
 -   [Dependencies](https://github.com/Paiet/Capstone/wiki/Dependencies)
 
-### [Sprint]( )
+### Sprints
 
 -   [Sprint 1](https://github.com/Paiet/Capstone/wiki/Sprint-1)
 -   [Sprint 2](https://github.com/Paiet/Capstone/wiki/Sprint-2)
