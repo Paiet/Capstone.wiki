@@ -26,7 +26,7 @@ Capstone Design
     -   [Looking for ICS Forensics Artifacts](https://github.com/Paiet/Capstone/wiki/Looking-at-ICS-Forensics-Artifacts)
     -   [ICS](https://github.com/Paiet/Capstone/wiki/ICS)
 -   [Design Project 2](https://github.com/Paiet/Capstone/wiki/Landing-Page:-Design-Project-2)
-    -   [Test Network]()
+    -   [Test Network](https://github.com/Paiet/Capstone/wiki/Setting-up-an-ICS-Network-Following-the-Purdue-Model)
     -   [Palo Alto NGFW](https://github.com/Paiet/Capstone/wiki/Pan-OS)
 
 ### Miscellaneous
