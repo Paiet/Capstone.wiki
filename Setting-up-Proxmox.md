@@ -15,7 +15,6 @@ Next, set the country and timezone, which will mainly be used for scheduled task
 
 Next, set a secure root password and email. This password will be used to log into the host via the console, SSH, and the web GUI, so the password should be as strong as possible. The email is used for notifications like backup failure warnings.
 
-![](https://github.com/dannytech/cc-ccc/raw/main/Graphics/Implementation/Proxmox%20Install/proxmox-step4.jpg)
 
 The next step is to configure networking on the node. By default, Proxmox will only accept a static IP for the host, though this can be changed to DHCP from the command line later. Note, however, that if DHCP assigns the address, it *must not change*. The static IP entered here is stored in the hosts file and used for various clustering and other purposes, and failing to keep that address up to date will prevent VMs from starting.
 
