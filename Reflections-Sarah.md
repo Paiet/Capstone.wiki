@@ -68,3 +68,20 @@
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Cabling our environment is crucial to getting everything working
   * Wiring and cording our PLCs is important to ensure successful integration of the entire system
+
+## Week 07 Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * Reached out the ICS experts to determine the most efficient way to develop solutions to networking and wiring issues.
+  * Maintained a safe working environment and prevented accidents such as electrical fires.
+  * Acquired a new battery for our multimeter
+  * Cabled some of our environment
+  * Started coding out PLC
+* Issues encountered and how you addressed them
+  * The lack of available documentation on how to cable and set up our PLCs. Our own documentation on how to set up ICS systems may be useful for future reference.
+  * The inability to copy paste our code into the PLC environment
+* Skills acquired or strengthened and lessons learned
+  * Ldl programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+  * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Configuring our PLC is the next step.
