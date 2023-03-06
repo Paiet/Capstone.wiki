@@ -1,45 +1,28 @@
 Covenant is an open-source command and control (C2) framework that allows you to manage and control a network of compromised machines. In this tutorial, we will go over how to set up a Covenant C2 server for use in penetration testing.
 
-Before you begin, make sure that you have the following prerequisites:
+tep 1: Set up the Covenant C2 Server Covenant C2 is an open-source, .NET-based command and control framework that can be used for penetration testing. To set up the Covenant C2 server, follow these steps:
 
--   A Windows machine with the .NET Framework 4.6 or higher installed
--   Visual Studio 2017 or higher with the .NET desktop development workload installed
--   A GitHub account
+1.  Download and install the .NET Core SDK and runtime from the official website.
+2.  Download the latest version of the Covenant C2 server from the GitHub repository.
+3.  Extract the downloaded archive to a directory of your choice.
+4.  Open a command prompt or terminal window and navigate to the extracted directory.
+5.  Run the following command to start the Covenant C2 server: `dotnet Covenant.dll`
 
-1.  First, you will need to clone the Covenant repository from GitHub. To do this, open a command prompt and navigate to the directory where you want to clone the repository. Then, run the following command:
+Step 2: Set up a Listener After setting up the Covenant C2 server, the next step is to set up a listener. The listener is used to receive incoming connections from target systems. To set up a listener, follow these steps:
 
-Copy code
+1.  In the Covenant C2 server, click on the "Listeners" tab.
+2.  Click on the "Add Listener" button and select the type of listener you want to create, such as HTTP, HTTPS, or DNS.
+3.  Enter the necessary details for the listener, such as the IP address and port number.
+4.  Click on the "Create Listener" button to create the listener.
 
-`git clone https://github.com/cobbr/Covenant`
+Step 3: Create an Implant The implant is the payload that will be executed on the target system to establish a connection with the Covenant C2 server. To create an implant, follow these steps:
 
-1.  Next, navigate to the `Covenant` directory and run the following command to restore the required NuGet packages:
+1.  In the Covenant C2 server, click on the "Grunt" tab.
+2.  Click on the "Add Grunt" button to create a new implant.
+3.  Enter the necessary details for the implant, such as the name, operating system, and architecture.
+4.  Select the listener you want to use for the implant.
+5.  Click on the "Create Grunt" button to create the implant.
 
-Copy code
+Step 4: Execute the Implant The next step is to execute the implant on the target system. The implant can be executed using various methods, such as phishing emails, social engineering, or exploiting vulnerabilities in the target system.
 
-`dotnet restore`
-
-1.  Once the packages have been restored, run the following command to build the Covenant solution:
-
-Copy code
-
-`dotnet build Covenant.sln`
-
-1.  After the solution has been built, you can run Covenant by navigating to the `Covenant/Covenant/bin/Debug/netcoreapp2.1` directory and running the following command:
-
-Copy code
-
-`dotnet Covenant.dll`
-
-1.  When you run Covenant for the first time, it will create a default configuration file in the `Covenant/Covenant/bin/Debug/netcoreapp2.1` directory. Open this file in a text editor and modify the values as needed. For example, you may want to change the `ListenAddress` and `ListenPort` to specify the address and port that Covenant should listen on.
-
-2.  Once you have configured Covenant to your liking, you can start the server by running the following command from the `Covenant/Covenant/bin/Debug/netcoreapp2.1` directory:
-
-Copy code
-
-`dotnet Covenant.dll serve`
-
-Your Covenant C2 server is now up and running! You can access the web-based user interface by going to `http://<ListenAddress>:<ListenPort>` in a web browser, where `<ListenAddress>` and `<ListenPort>` are the values you specified in the configuration file.
-
-From here, you can manage your network of compromised machines and use Covenant's various features to conduct your penetration testing activities.
-
-I hope this tutorial has been helpful in getting you started with Covenant. Good luck with your pentesting!
+Step 5: Monitor the Connection After executing the implant, the connection will be established with the Covenant C2 server. You can monitor the connection and control the target system through the Covenant C2 server. The server provides various features, such as command execution, file upload/download, and keylogging.
