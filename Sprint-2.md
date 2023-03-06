@@ -18,8 +18,8 @@ During this sprint, we will set up and secure the industrial control system (ICS
 
 -   Meet with LC to discuss creating a team: Finally, the team met with the LC during Sprint 2 to discuss creating a team for the project. This included identifying potential team members, establishing roles and responsibilities, and creating a plan for collaboration moving forward.
 
-## Ouctomes
-We successfully configured and secured the PLCs, HMIs, power supplies, and networking infrastructure during this sprint. We also conducted a thorough vulnerability assessment of the ICS network, identifying and addressing potential security risks. Additionally, We met with the LC to discuss team formation and ensure the network is adequately secured.
+## Outcomes:
+During this sprint, we successfully configured and secured the PLCs, HMIs, power supplies, and networking infrastructure. We also conducted a thorough vulnerability assessment of the ICS network, identifying and addressing potential security risks. Additionally, We met with the LC to discuss team formation and ensure the network is adequately secured.
 
 ## Discrete Tasks:
 * https://github.com/users/Paiet/projects/2/views/1
