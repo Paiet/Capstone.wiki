@@ -46,6 +46,6 @@ Capstone Implementation
 -   [Sprint 3]()
 -   [Sprint 4]()
 
-[SarahF's Capstone Implementation Weekly Reflections](https://github.com/Paiet/Capstone/wiki/Reflections-Sarah)
-[NickM's Capstone Implementation Weekly Reflections](https://github.com/Paiet/Capstone/wiki/Reflections-Nick)
+- [SarahF's Capstone Implementation Weekly Reflections](https://github.com/Paiet/Capstone/wiki/Reflections-Sarah)
+- [NickM's Capstone Implementation Weekly Reflections](https://github.com/Paiet/Capstone/wiki/Reflections-Nick)
 
