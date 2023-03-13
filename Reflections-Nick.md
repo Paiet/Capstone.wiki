@@ -8,7 +8,7 @@
 -   Lessons Learned: Importance of acquiring the right cables & PLC for progress.
 -   Thoughts for next week: Focus on acquiring necessary cables & PLC for project progress.
 
-## Week 03 Reflection:
+## Week 03 Reflection
 
 ### Tasks Worked On:
 
@@ -77,8 +77,8 @@ Thoughts/Ideas Impacting Next Week's Work:
 -   Ensure that all components are compatible with each other and the ICS network.
 -   Document all procurement and setup processes for future reference.
 
-Week 05 Reflection:
--------------------
+Week 05 Reflection
+------------------
 -   Accomplishments, Tasks Undertaken, and Tasks Completed
     -   Delivery of the remaining devices
     -   Acquisition of cabling materials
@@ -91,8 +91,8 @@ Week 05 Reflection:
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
     -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed as soon as possible. Also, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
 
-Week 06 Reflection:
--------------------
+Week 06 Reflection
+------------------
 -   Accomplishments, Tasks Undertaken, and Tasks Completed
     -   Worked with industrial professionals on solutions to our networking and wiring issues
     -   Orderded solid copper core cables 
@@ -105,8 +105,8 @@ Week 06 Reflection:
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
     -   We must work on wiring and writing code for each of our PLC's test processes.
 
-Week 07 Reflection:
--------------------
+Week 07 Reflection
+------------------
 Summary of accomplishments, tasks worked on, and tasks completed:
 
 -   Researched security measures for industrial control systems
