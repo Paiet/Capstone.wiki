@@ -85,3 +85,17 @@
   * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Configuring our PLC is the next step.
+
+## Week 08 Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * We acquired thew help of an electrician from physical plant
+  * Started coding out PLC
+* Issues encountered and how you addressed them
+  * The lack of available documentation on how to cable and set up our PLCs. Our own documentation on how to set up ICS systems may be useful for future reference.
+  * The inability to copy paste our code into the PLC environment
+* Skills acquired or strengthened and lessons learned
+  * Ldl programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+  * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Coding our environment is the next step.
