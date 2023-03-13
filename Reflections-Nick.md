@@ -37,13 +37,13 @@
 
 ## Week 04 Reflection:
 Key Objectives for the Sprint:
-Summary of Accomplishments: We successfully acquired the remaining devices for our Industrial Control System (ICS) network in this sprint. We were initially unable to purchase the devices ourselves, but we reached out to the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
+Summary of Accomplishments: In this sprint, we acquired the remaining devices for our Industrial Control System (ICS) network. We were initially unable to purchase the devices ourselves, but we contacted the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
 
 Tasks Worked On:
 
 -   Research and identify the necessary devices for the ICS network.
 -   Contact and negotiate with suppliers and vendors for the devices.
--   Seek alternative solutions for procurement, such as reaching out to the Leahy Center.
+-   Seek alternative procurement solutions, such as contacting the Leahy Center.
 
 Tasks Completed:
 
@@ -52,7 +52,7 @@ Tasks Completed:
 Issues Encountered and How Addressed:
 
 -   Unable to purchase the devices ourselves.
--   Solved by reaching out to the Leahy Center and obtaining their agreement to purchase the devices for us.
+-   Solved by contacting the Leahy Center and obtaining their agreement to purchase our devices.
 
 Skills Acquired or Strengthened:
 
@@ -84,12 +84,12 @@ Week 05 Reflection:
     -   Acquisition of cabling materials
     -   Initiated the setup process of our environment
 -   Challenges Experienced and How They Were Addressed
-    -   Inadequate documentation on how to cable and set up the PLCs, which was overcome by reaching out to experts in the field, consulting online forums and resources to gather information and insights.
+    -   Inadequate documentation on how to cable and set up the PLCs, which was overcome by reaching out to experts in the field and consulting online forums and resources to gather information and insights.
 -   Acquired or Enhanced Skills and Lessons Learned
     -   Proficiency in LDL programming language
     -   Knowledge of ICS protocols, communication patterns, and system architecture
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
-    -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed promptly. Additionally, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
+    -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed as soon as possible. Also, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
 
 Week 06 Reflection:
 -------------------
@@ -107,7 +107,7 @@ Week 06 Reflection:
 
 Week 07 Reflection:
 -------------------
-Summary of accomplishments, tasks worked on, tasks completed:
+Summary of accomplishments, tasks worked on, and tasks completed:
 
 -   Researched security measures for industrial control systems
 -   Created a risk management plan for industrial control systems
@@ -129,4 +129,32 @@ Thoughts/ideas that may impact the next week of work on your Capstone:
 
 -   Develop a comprehensive security plan for industrial control systems
 -   Incorporate the risk management and contingency plans developed so far
--   Explore the potential use of artificial intelligence in detecting and preventing cyberattacks on industri
+-   Explore the potential use of artificial intelligence in detecting and preventing cyberattacks on industry
+
+Week 08 Reflection
+-------------------
+Summary of accomplishments, tasks worked on, and tasks completed:
+
+-   Acquired help from an electrician from the physical plant
+-   Started coding out our PLC systems
+
+Issues encountered and addressed:
+
+-   Lack of available documentation on how to cable and set up our PLCs
+    -   Relying on our own ICS system documentation for reference
+-   Inability to copy and paste code into the PLC environment
+    -   Strengthened our skills and knowledge of Ladder Logic programming language
+-   Acquired knowledge of ICS protocols, communication patterns, and architecture
+-   Developed skills in quality assurance testing using a multimeter
+
+Skills acquired or strengthened:
+
+-   Ladder Logic programming language
+-   Knowledge of ICS protocols, communication patterns, and architecture
+-   Electrical wiring skills
+-   Quality assurance testing using a multimeter
+
+Thoughts/ideas for the next week of work:
+
+-   Excited to continue coding our environment
+-   Confident that the progress made in the past week has set a strong foundation for the work ahead
