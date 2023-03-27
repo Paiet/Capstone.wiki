@@ -7,3 +7,6 @@
 ## Important Notes:
 * Test continuity with a multimeter to ensure you don't trip the breaker
 * Make sure minimal copper wiring is exposed
+
+## Color meanings
+
