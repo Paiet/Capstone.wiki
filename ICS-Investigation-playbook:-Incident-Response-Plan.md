@@ -1,4 +1,4 @@
-# ICS Investigation playbook
+# ICS Investigation playbook: Incident Response Plan
 
 ## Preparation:
 1. Develop and maintain an up-to-date inventory of ICS assets, including hardware, software, firmware, and network devices, along with their configurations, patch levels, and communication relationships.
