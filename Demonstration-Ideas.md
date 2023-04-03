@@ -10,5 +10,5 @@
 
 * Idea 3: Set up ICS environment and have ICS system monitor water levels or other variable, for example have valve open and close when water/temperature reaches a certain level, showing model draining of nuclear power plant.
   * Pros: Interactive, fun, maybe not expensive.
-  * Cons: ???.
+  * Cons: Liquid around are devices is not the greatest of ideas.
 
