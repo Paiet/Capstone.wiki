@@ -19,17 +19,17 @@
 2. Gather relevant artifacts, such as forensic images, memory dumps, and malware samples, using chain-of-custody procedures to maintain the integrity of the evidence for potential legal actions.
 3. Perform in-depth analysis of firmware, software, and configuration files to identify vulnerabilities, backdoors, or other security flaws, using reverse engineering tools and static/dynamic code analysis techniques.
 4. Inspect physical devices for signs of tampering, unauthorized connections, or modifications, collaborating with facility management and physical security teams to ensure a comprehensive assessment.
-5.. Review historical data and trends to identify patterns that may indicate potential security issues or areas of concern, leveraging data analytics and machine learning techniques to improve detection capabilities.
+5. Review historical data and trends to identify patterns that may indicate potential security issues or areas of concern, leveraging data analytics and machine learning techniques to improve detection capabilities.
 
 ## Remediation and Recovery:
 1. Implement necessary patches, updates, and configuration changes to address identified vulnerabilities and security gaps, ensuring proper testing and validation before deployment.
 2. Remove any detected malicious software, unauthorized users, or unauthorized modifications to ICS components, following best practices for malware removal and system hardening.
-3. Restore affected systems to their pre-incident state, using backups, redundant systems, or vendor-provided recovery tools, ensuring that restoration processes do not reintroduce vulnerabilities or malicious elements.
+3. Restore affected systems to their pre-incident state using backups, redundant systems, or vendor-provided recovery tools, ensuring that restoration processes do not reintroduce vulnerabilities or malicious elements.
 4. Validate the integrity and functionality of the restored systems through extensive testing, including functional tests, performance tests, and security assessments.
 5. Gradually reintegrate the affected systems back into the ICS environment, closely monitoring for any signs of recurring issues or new security incidents.
 
 ## Lessons Learned and Improvement:
-1. Conduct a post-incident review to analyze the effectiveness of the DFIR process and identify areas for improvement.
+1. Conduct a post-incident review to analyze the DFIR process's effectiveness and identify improvement areas.
 2. Update the ICS inventory, baseline, and security policies based on the lessons learned from the investigation.
 3. Implement additional security measures, such as network segmentation, strong authentication, and employee training, to strengthen the ICS security posture.
 4. Share relevant information and findings with industry peers and ISACs to help improve collective security awareness and defenses.
