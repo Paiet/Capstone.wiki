@@ -1,4 +1,4 @@
-ntroduction: An Incident Response Plan is a critical component of any organization's security framework. It is a pre-defined set of procedures that helps to minimize the impact of a security incident and provides a prompt and effective response. In this document, we will create an Incident Response Plan for an Industrial Control System (ICS) network.
+Introduction: An Incident Response Plan is a critical component of any organization's security framework. It is a pre-defined set of procedures that helps to minimize the impact of a security incident and provides a prompt and effective response. In this document, we will create an Incident Response Plan for an Industrial Control System (ICS) network.
 
 Step 1: Establish an Incident Response Team The first step in creating an Incident Response Plan is to establish an Incident Response Team. The team should include representatives from different departments, including IT, security, operations, and management. The team should be trained and equipped to respond to different types of security incidents.
 
