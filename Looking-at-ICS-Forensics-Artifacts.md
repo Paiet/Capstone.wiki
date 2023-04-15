@@ -17,5 +17,3 @@
 9.  Control Logic: Control logic is the software that controls the operation of an ICS device or system. It can be used to identify system vulnerabilities and determine the extent of an attack.
 
 10. Communication Protocols: Communication protocols facilitate communication between ICS devices and systems. They can be used to identify unauthorized access attempts and potential system failures.
-
-These artifacts can be used to investigate and identify security incidents in Industrial Control Systems. It's important to note that investigating ICS incidents requires specialized knowledge and expertise, as ICS systems have unique characteristics and requirements that must be considered.
