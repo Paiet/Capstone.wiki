@@ -37,7 +37,7 @@
 
 ## Week 04 Reflection:
 Key Objectives for the Sprint:
-Summary of Accomplishments: In this sprint, we acquired the remaining devices for our Industrial Control System (ICS) network. We were initially unable to purchase the devices ourselves, but we contacted the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
+Summary of Accomplishments: We acquired the remaining devices for our Industrial Control System (ICS) network in this sprint. We were initially unable to purchase the devices ourselves, but we contacted the Leahy Center, and they agreed to purchase them for us. The devices are expected to arrive within the next week.
 
 Tasks Worked On:
 
@@ -69,7 +69,7 @@ Thoughts/Ideas Impacting Next Week's Work:
 -   The arrival of the devices is a crucial next step in our project, and we're awaiting them.
 -   We will begin setting up the ICS network as soon as the devices arrive.
 -   Research and identify the hardware and software components for the ICS network.
--   Purchase all required components and make sure they are received on time.
+- I'd appreciate it if you could purchase all required components and ensure they are received on time.
 -   Establish a timeline for the setup of the ICS network.
 -   Create a budget for the procurement and setup of the ICS network.
 -   Research and select the best suppliers and vendors for the components.
@@ -89,7 +89,7 @@ Week 05 Reflection
     -   Proficiency in LDL programming language
     -   Knowledge of ICS protocols, communication patterns, and system architecture
 -   Thoughts and Ideas That May Influence the Next Phase of Capstone
-    -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that should be completed as soon as possible. Also, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
+    -   The cabling process is critical in ensuring the entire system's functionality. It is a priority that you should complete as soon as possible. Also, documenting our processes and procedures as we work through the setup of our environment may be helpful for future reference and for sharing with others.
 
 Week 06 Reflection
 ------------------
@@ -158,3 +158,30 @@ Thoughts/ideas for the next week of work:
 
 -   Excited to continue coding our environment
 -   Confident that the progress made in the past week has set a strong foundation for the work ahead
+
+Final Reflection
+----------------
+
+Summary of accomplishments, tasks worked on, and tasks completed:
+
+-   We acquired and set up all devices for our ICS project.
+-   We learned ladder logic to code some of our devices.
+-   We set up a C2 for communication and control.
+-   We created an incident response playbook to handle potential security incidents.
+-   We created documentation on how to cable our power supply and various aspects of building an ICS.
+
+Issues encountered and how they were addressed:
+
+-   We had issues acquiring our devices and got the Leahy Center to acquire half of them for us, and Automation Direct donated the other half.
+-   We had difficulty cabling our power supply, so we acquired help from an electrician and created documentation for future projects.
+
+Skills acquired or strengthened and lessons learned:
+
+-   Ladder Logic (LDL) programming language.
+-   Knowledge of ICS protocols, communication patterns, and architecture.
+-   Knowledge and skills in electrical wiring and quality assurance testing using a multimeter. We learned how to wire different types of connectors.
+
+What we learned and what we might have done differently:
+
+-   We learned more documentation must be available to the public on how to set up ICS and even less on ICS security. Most, if not all, of the available documentation, was created by the manufacturers of ICS systems, with minimal documentation or testing done by third-party organizations.
+-   What we would have done differently is possibly making our group a 3-person team. Another thing would be materials acquisition; if we had acquired our materials earlier, we could have tested malware against our systems. This would have allowed us to better understand and address potential security vulnerabilities in our ICS setup.
