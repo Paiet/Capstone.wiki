@@ -116,3 +116,21 @@
   * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter, we learned how to wire different types of connectors
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Continuing to code our environment is the next step.
+
+## Final Reflection
+* Summary of accomplishments, tasks worked on, tasks completed
+  * We acquired and set up all devices
+  * We learned ladder logic and used it to code some of our devices
+  * We set up a C2
+  * We created an incident response playbook
+  * We created documentation on how to cable our power supply, as well as other various aspects of building an ICS
+* Issues encountered and how you addressed them
+  * We had issues acquiring our devices and ended up getting the Leahy Center to acquire half of them for us and got the other half donated from Automation Direct
+  * We had difficulty cabling out power supply, we acquired help from an electrician an created documentation for future projects.
+* Skills acquired or strengthened and lessons learned
+  * LDL programming language.
+  * Knowledge of ICS protocols, communication patterns, and architecture
+  * Knowledge and skills in electrical wiring as well as quality assurance testing using a multimeter, we learned how to wire different types of connectors
+* What do you learn and what mighty you have done differently?
+  * I learned that there is a sufficient lack of documentation available to the public on how to set up ICS and even less on ICS security. Most, if not all of the available documentation was created by the manufacturers of ICS systems, there was minimal documentation or testing done by third party organizations.
+  * What we would have done differently was possibly make our group a 3 person team. Another thing would be materials acquisition, if we were able to acquire our materials earlier, we could have tested malware against our systems.
