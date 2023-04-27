@@ -1,7 +1,6 @@
-Sarah
 - Went to https://192.168.204.129/
 
-### 3.1 Create a New Security Zone
+### Create a New Security Zone
 - "Security zones are a logical way to group physical and virtual interfaces on the firewall to control and log the traffic that traverses your network through the firewall. An interface on the firewall must be assigned to a security zone before the interface can process traffic. A zone can have multiple interfaces of the same type (for example, Tap, Layer 2, or Layer 3 interfaces) assigned to it, but an interface can belong to only one zone."
 
 - In the web interface, select **Network** > **Zones**.
@@ -16,7 +15,7 @@ Sarah
 ![Image](https://user-images.githubusercontent.com/60114072/196056000-d367b02d-6bae-497b-935c-13a27eb835e1.png)
 - Click ok
 
-### 3.2 Create Interface Management Profiles
+### Create Interface Management Profiles
 
 - "An Interface Management Profile protects the firewall from unauthorized access by defining the services and IP addresses that a firewall interface permits. You can assign an Interface Management Profile to Layer 3 Ethernet interfaces (including subinterfaces) and to logical interfaces (aggregate, VLAN, loopback, and tunnel interfaces)."
 - In the web interface, select **Network** > **Network Profiles** > **Interface Mgmt**.
@@ -44,7 +43,7 @@ Sarah
 - Verify that your configuration is like the following
 ![Image](https://user-images.githubusercontent.com/60114072/196056413-3ab5c422-af61-4fce-bf95-cc1ed7cfdaad.png)
 
-### 3.3 Configure Ethernet Interfaces
+### Configure Ethernet Interfaces
 - "Firewall interfaces, or ports, enable a firewall to connect with other network devices and other interfaces within the firewall. The interface configuration of the firewall ports enables traffic to enter and exit the firewall. You can configure the firewall interfaces for virtual wire, Layer 2, Layer 3, and tap mode deployments."
 - In the web interface, select Network > Interfaces > Ethernet.
 - Click ethernet1/2 to configure the interface
@@ -167,7 +166,7 @@ Sarah
 - Verify that your configuration is like the following
 ![Image](https://user-images.githubusercontent.com/60114072/196059754-28276590-b091-4336-a78e-851d0c2c3af3.png)
 
-### 3.4 Create a Virtual Wire
+### Create a Virtual Wire
 - "A virtual wire interface binds two Ethernet ports. A virtual wire interface allows all traffic or just selected VLAN traffic to pass between the ports. No other switching or routing services are available."
 - In the web interface, select Network > Virtual Wires.
 - Click Add
@@ -185,7 +184,7 @@ Sarah
 - Verify that your configuration is like the following
 ![Image](https://user-images.githubusercontent.com/60114072/196061596-3466cd51-d86b-481e-aff4-a5989299caa8.png)
 
-### 3.5 Create a Virtual Router
+### Create a Virtual Router
 
 - In the web interface, select Network > Virtual Routers.
 - Click default to open the default virtual router.
@@ -196,15 +195,7 @@ Sarah
 - Click OK to close the Virtual Router - default window.
 - Commit all changes
 
-
-
-
-
-
-
-
-Nick
-### 3.7 Modify Outside Interface Configuration
+### Modify Outside Interface Configuration
 - "In this section, you will reconfigure Ethernet Interface 1/1 to use a static IP address and add a static route to your virtual router. Under most conditions you will configure the firewall’s Layer 3 interfaces with static IP addresses. We initially configured ethernet1/1 to use the DHCP client function only to illustrate the feature should you ever need it."
 - In the web interface, select Network > Interfaces > Ethernet.
 - Select but do not open ethernet1/1:
@@ -239,7 +230,6 @@ Nick
 | Destination | 0.0.0.0/0 |
 | Next Hop | Verify that IP Address is selected |
 | Next Hop IP Address | 192.168.204.2/24 | 
-
 
 - Click OK to add the static route.
 - Click OK to close the Virtual Router – lab-vr configuration window.
