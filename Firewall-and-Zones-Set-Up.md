@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/60114072/234761181-0767f8d6-5a3b-4ffe-bf57-14cc568b86d6.png)
+
 - Went to https://192.168.204.129/
 
 ### Create a New Security Zone
