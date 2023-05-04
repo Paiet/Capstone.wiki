@@ -159,6 +159,27 @@ Thoughts/ideas for the next week of work:
 -   Excited to continue coding our environment
 -   Confident that the progress made in the past week has set a strong foundation for the work ahead
 
+Week 09 Reflection
+------------------
+
+-   SPRING BREAK!
+
+Week 10 Reflection
+------------------
+
+-   Overview of achievements, tasks undertaken, and tasks completed
+    -   Electrician assisted in wiring the power supply.
+    -   Continued programming the PLC.
+-   Problems faced and solutions implemented
+    -   Scarcity of documentation for cabling and setting up PLCs. Creating our own ICS system setup guide could be helpful for future projects.
+    -   Inability to copy and paste code into the PLC environment.
+-   Skills gained or improved and insights acquired
+    -   Proficiency in Ldl programming language.
+    -   Understanding of ICS protocols, communication patterns, and architecture.
+    -   Knowledge and abilities in electrical wiring and multimeter-based quality assurance testing, including wiring various connector types.
+-   Ideas or thoughts that might affect the upcoming week of Capstone work
+    -   Ongoing coding of the environment is the next step.
+
 Final Reflection
 ----------------
 
